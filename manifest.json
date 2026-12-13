@@ -1,0 +1,30 @@
+{
+  "name": "Buildoraa - Fashion Design Game",
+  "short_name": "Buildoraa",
+  "description": "Travel back 1000 years, design new wears inspired by ancient beauty, complete daily challenges, and vote on creations.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0f0f12",
+  "theme_color": "#ff3b6b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
