@@ -56,7 +56,7 @@ Now players have to rebuild it — but BETTER.
 
 ## Contributing
 
-This is an open development project. Ideas for new eras, new challenges, and new game features are welcome.
+This is an open development project. Ideas for new eras, new challenges, and new game features are welcome. 
 
 ---
 © 2026 BUILDORAA — Built by Developers. Designed by Time Travellers.
